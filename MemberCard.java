@@ -62,6 +62,7 @@ public class MemberCard {
 
     //COPY CONSTRUCTOR
     MemberCard(MemberCard other) {
+        this..cardNo = generateCardNo();
         this.studentName = other.studentName;
         this.department = other.department;
         this.semester = other.semester;
@@ -85,25 +86,14 @@ public class MemberCard {
     }
 
     //METHOD FOR FEE PAYMENT
-    public double payFee(double amount){
-        setAmount(amount);
-        feePaid+=amount;
-        return feePaid;
-    }
-
-    //SETTER
-    public void setAmount(double amount){
-        if(amount>0){
-            this.amount=amount;
-        }
+    public void payFee(double amount){
+         if(amount>0){
+             feePaid+=amount;
+         }
         else
             System.out.println("Negative amounts not allowed.");
     }
 
-    //GETTER
-    public double getAmount(){
-        return amount;
-    }
     //TOSTRING FUNCTION
     public String toString(){
         return String.format("Card Number :  %8s| Student Name :  %8s| Department :  %10s| Semester : %2d| Fee Paid : %7.2f| Active : %5b" ,
