@@ -62,7 +62,7 @@ public class MemberCard {
 
     //COPY CONSTRUCTOR
     MemberCard(MemberCard other) {
-        this..cardNo = generateCardNo();
+        this.cardNo = generateCardNo();
         this.studentName = other.studentName;
         this.department = other.department;
         this.semester = other.semester;
