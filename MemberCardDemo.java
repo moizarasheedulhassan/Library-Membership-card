@@ -8,6 +8,11 @@ public class MemberCardDemo {
         MemberCard m5=new MemberCard("Maham","BSCE",2,0.0,false);
         MemberCard m6=new MemberCard(m4);
 
+        //METHOD CALL
+        m1.payFee(3000.0);
+        m3.deactivateCard();
+        m6.activateCard();
+        
         //PRINTING
         System.out.println(m1);
         System.out.println(m2);
@@ -15,10 +20,6 @@ public class MemberCardDemo {
         System.out.println(m4);
         System.out.println(m5);
         System.out.println(m6);
-
-        m1.payFee(3000.0);
-        m3.deactivateCard();
-        m6.activateCard();
 
         System.out.println("Total Cards : "+MemberCard.getTotalCards());
     }
